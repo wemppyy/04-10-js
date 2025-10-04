@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Document</title>
+      <link rel="stylesheet" href="styles.css" />
+   </head>
+
+   <body>
+      <div class="details">
+         <button class="details__close" id="detailsCloseBtn">x</button>
+         <h2 class="details__title">Details:</h2>
+         <div class="details__info">
+            <div class="details__info-inner">
+               <p class="details__text">
+                  Title: <span id="detailsTitle"></span>
+               </p>
+               <p class="details__text">Year: <span id="detailsYear"></span></p>
+               <p class="details__text">Type: <span id="detailsType"></span></p>
+               <p class="details__text">
+                  ImdbID: <span id="detailsImdbID"></span>
+               </p>
+            </div>
+            <img
+               id="detailsPoster"
+               src=""
+               alt="Movie Poster"
+               class="details__poster"
+            />
+         </div>
+      </div>
+      <main class="main">
+         <h2 class="title">Search:</h2>
+         <div class="search__block">
+            <div class="title__block">
+               <p class="title__text" id="titleLabel">Title:</p>
+               <input type="text" class="title__input input" id="titleInput" />
+            </div>
+            <div class="type__block">
+               <p class="type__text">Type:</p>
+               <select class="type__select input" id="typeSelect">
+                  <option value="movie">Movie</option>
+                  <option value="series">Series</option>
+                  <option value="episode">Episode</option>
+               </select>
+            </div>
+            <button class="search__button" id="searchBtn">Search</button>
+         </div>
+         <h2 class="title">Films:</h2>
+         <div class="movies__block">
+            <ul class="movies__list" id="moviesList" page="1">
+               <p>Please use the search to find movies.</p>
+               <!-- <li class="movies__list-item">
+                 <img
+                     src="https://m.media-amazon.com/images/M/MV5BMzU5ZGYzNmQtMTdhYy00OGRiLTg0NmQtYjVjNzliZTg1ZGE4XkEyXkFqcGc@._V1_SX300.jpg"
+                     alt=""
+                     class="movies__list-img"
+                 />
+                 <div class="movies__list-inner">
+                     <p class="movies__list-title">Title</p>
+                     <p class="movies__list-description">
+                       Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                       Nobis, blanditiis?
+                     </p>
+                     <p class="movies__list-year">2025</p>
+                     <button class="movies__list-button">Details</button>
+                 </div>
+               </li> -->
+            </ul>
+         </div>
+         <div class="pagination__block" id="paginationBlock">
+            <button class="pagination__button" id="prevBtn"><<</button>
+            <button class="pagination__button" id="pageIndicator">1</button>
+            <button class="pagination__button" id="nextBtn">>></button>
+         </div>
+      </main>
+      <script type="module" src="scripts/main.js"></script>
+   </body>
+</html>
